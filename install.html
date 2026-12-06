@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Install - All Pro Football 2K8: Legacy Edition</title>
+<meta name="description" content="How to install and build All Pro Football 2K8: Legacy Edition from your own copy of the game, with the build tools, system requirements and troubleshooting.">
+<meta property="og:title" content="Install - All Pro Football 2K8: Legacy Edition">
+<meta property="og:description" content="How to install and build All Pro Football 2K8: Legacy Edition from your own copy of the game, with the build tools, system requirements and troubleshooting.">
+<meta name="theme-color" content="#08080b">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">ALL PRO FOOTBALL 2K8 <b>LEGACY EDITION</b></a>
+    <nav class="nav"><a href="index.html">Home</a><a href="features.html">Features</a><a href="install.html" aria-current="page">Install</a><a href="guide.html">Guide</a><a href="about.html">About</a></nav>
+  </div>
+</header>
+<main>
+<div class="page-head"><div class="wrap">
+  <div class="label">Getting started</div>
+  <h1>Install</h1>
+  <p class="sub">Extract, add your game files, build the game once, press PLAY.</p>
+</div></div>
+
+<section>
+  <div class="wrap prose">
+    <div class="note warn"><strong>You need your own copy of the game.</strong> All Pro Football 2K8 for Xbox 360:
+    default.xex and the folders beside it, extracted from your disc. No game files or game code are included: you
+    build the game on your own PC from your own copy, with the ReXGlue SDK that comes in the download.</div>
+    <h2>Setup</h2>
+    <ol>
+      <li>Extract the Legacy Edition zip to a folder you can write to, such as <code>C:\Games</code>. Not Program
+      Files, and not a OneDrive-synced folder such as the Desktop: the game keeps its saves and a 6 GB replay drive
+      inside this folder.</li>
+      <li>Copy your game files (default.xex and the folders beside it, not an .iso) into the <code>assets</code>
+      folder. Leave the PNG files already there. Only the retail disc's default.xex is supported; the build checks
+      it.</li>
+      <li>Install the <a href="#build-tools">build tools</a> (once).</li>
+      <li>Run <strong>Build 2K8 Legacy Edition.bat</strong>. It turns your default.xex into C++ with the ReXGlue SDK,
+      compiles it, and puts <strong>2K8 Legacy Edition.exe</strong> in the <code>bin</code> folder. The first build
+      takes about 2 minutes on a fast 24-thread PC and up to about 20 on a 4-core one. Everything it does is written
+      to <code>build.log</code>.</li>
+      <li>Run <strong>APF 2K8 LE - Launcher</strong>. The light at the bottom left turns green when the game files
+      are found. Choose your settings and press <strong>PLAY</strong>.</li>
+    </ol>
+    <h3 id="build-tools">Build tools</h3>
+    <p>Free tools from Microsoft and open-source projects. They aren't in the download: the Windows SDK and
+    Microsoft's C++ libraries may not be shared, so you install them yourself.</p>
+    <ul>
+      <li><strong>Visual Studio 2022 or newer, or just the Visual Studio Build Tools</strong>
+      (<a href="https://visualstudio.microsoft.com/downloads/">visualstudio.microsoft.com/downloads</a>, "Build Tools
+      for Visual Studio"), with the <strong>Desktop development with C++</strong> workload. It must include the MSVC
+      C++ build tools (x64) and a <strong>Windows 10 or Windows 11 SDK</strong>: the Windows headers and libraries the
+      game links against. About 5 to 7 GB.</li>
+      <li><strong>LLVM (Clang) 20 or newer</strong>, tested with 23.1.4:
+      <a href="https://github.com/llvm/llvm-project/releases">github.com/llvm/llvm-project/releases</a>, or
+      <code>winget install LLVM.LLVM</code></li>
+      <li><strong>CMake 3.25 or newer</strong>: <code>winget install Kitware.CMake</code></li>
+      <li><strong>Ninja</strong>: <code>winget install Ninja-build.Ninja</code></li>
+      <li><strong>Python 3</strong> (<a href="https://www.python.org/">python.org</a>; tick "Add python.exe to
+      PATH"). The build uses it to rebuild the equipment models from your game files.</li>
+    </ul>
+    <p>Open a new terminal after installing, so the tools are found. If the build stops, its message says which tool
+    or file is missing, and <code>build.log</code> has the whole output.</p>
+    <p><strong>APF 2K8 LE - Quick Start</strong> starts the game straight away with the Launcher's settings. If Windows
+    SmartScreen warns about an unknown app, choose More info &gt; Run anyway.</p>
+    <h3>Updating</h3>
+    <p>Back up <code>bin\saves</code>, extract the new version over your Legacy Edition folder, and run
+    <strong>Build 2K8 Legacy Edition.bat</strong> again. It only recompiles what changed.</p>
+  </div>
+</section>
+
+<section id="requirements">
+  <div class="wrap">
+    <h2>System requirements</h2>
+    <p class="sub">The recommended PC is the one the Legacy Edition is built and tested on. The minimum is an estimate:
+    nothing below the recommended PC has been tested yet.</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th></th><th>Minimum (estimated)</th><th>Recommended (tested)</th></tr>
+        <tr><td>OS</td><td>Windows 10, 64-bit</td><td>Windows 11, 64-bit</td></tr>
+        <tr><td>CPU</td><td>4 cores / 8 threads, e.g. Core i5-8400 or Ryzen 5 2600 (any 64-bit CPU with SSE4.1 runs
+          it)</td><td>Intel Core i7-13700HX or similar</td></tr>
+        <tr><td>Memory</td><td>8 GB</td><td>16 GB</td></tr>
+        <tr><td>Graphics</td><td>DirectX 12 card with 4 GB, e.g. GeForce GTX 1060 or Radeon RX 580</td>
+          <td>NVIDIA GeForce RTX 4070 (8 GB)</td></tr>
+        <tr><td>Storage</td><td>19 GB free, with the build tools</td><td>19 GB free on an SSD</td></tr>
+        <tr><td>Controller</td><td colspan="2">Xbox controller (or any controller Windows and SDL support)</td></tr>
+      </table>
+    </div>
+    <div class="prose">
+      <p>Storage: about 0.4 GB for the Legacy Edition, 0.3 GB for the build, 3.7 GB for your game files, 6 to 8 GB
+      for the build tools, and 6 GB the game makes on its first start for the replay drive, as on the Xbox 360. The recommended PC holds 60 fps at 2x internal resolution,
+      with brief drops in busy moments.</p>
+      <h3>On a slower PC</h3>
+      <ul>
+        <li>The shipped settings are tuned for the recommended PC. Tested and steady on an RTX 2060 Super with a Ryzen 7
+        2700: Internal Resolution 2x, FXAA, Texture Memory Standard, Shader Compilation Async, Render Path Accurate
+        (ROV), Sun Shadows on, and Ambient Occlusion, Bounce Light, Bloom, Sun Shafts, Sharpening and Filmic off.</li>
+        <li>Slowdowns come from the processor more than the graphics card, so turning effects off helps more than a
+        lower Internal Resolution.</li>
+        <li>AMD graphics cards are untested. If the game crashes or runs slowly, set GRAPHICS &gt; Render Path to Fast
+        (RTV). Fast turns off the lighting effects and shows the Celebration Manager and Team Package Editor black.</li>
+        <li>Laptops with two graphics chips should use the dedicated one. If the game is slow, set it in Windows
+        Settings &gt; Display &gt; Graphics.</li>
+      </ul>
+      <p>The Texture and Asset Editor needs Python 3 with numpy and Pillow:
+      <code>python -m pip install numpy Pillow</code>. The game itself doesn't.</p>
+    </div>
+  </div>
+</section>
+
+<section id="troubleshooting">
+  <div class="wrap prose">
+    <h2>Troubleshooting</h2>
+    <ul>
+      <li>The Launcher says the game hasn't been built: run Build 2K8 Legacy Edition.bat.</li>
+      <li>The build stops: read its last message. A missing tool: install it and open a new terminal. "Not the
+      version this project was made for": use the retail disc's default.xex.</li>
+      <li>Red light in the Launcher: click BROWSE and pick the folder with default.xex.</li>
+      <li>PLAY says RUNNING: the game is open. Close it to change texture packs.</li>
+      <li>A black menu: GRAPHICS &gt; Render Path &gt; Accurate.</li>
+      <li>Slow: the Performance preset, or Internal Resolution 1x.</li>
+      <li>A stutter the first time an effect appears: shaders are building; it stops.</li>
+      <li>No texture packs: TEXTURES &gt; Texture Packs ON.</li>
+      <li>Wrong player photos: TEXTURES &gt; Disable Player Portraits.</li>
+      <li>A frozen game: press F12 (writes hang_report.txt), then close it.</li>
+      <li>Reporting a problem: include the newest file in the <code>logs</code> folder.</li>
+    </ul>
+    <p>More in the <a href="guide.html#troubleshooting">Guide</a>.</p>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="by">MOD CREATED BY <b>BT ZERO</b> &nbsp;&middot;&nbsp; Early Access v0.8.0</div>
+    <p>Unofficial fan project. No game files, game assets or music are included: you need your own legally obtained
+    copy of All Pro Football 2K8 for Xbox 360.</p>
+    <p>All Pro Football 2K8 &copy; 2007 Take-Two Interactive Software, Inc. All copyrights and trademarks belong to
+    2K Sports and Take-Two Interactive. Not affiliated with or endorsed by 2K Sports, Take-Two Interactive or Visual
+    Concepts.</p>
+  </div>
+</footer>
+</body>
+</html>
