@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Features - All Pro Football 2K8: Legacy Edition</title>
-<meta name="description" content="What the Legacy Edition adds to All Pro Football 2K8: an open platform for roster, broadcast and era mods, native PC graphics, broadcast packages, Season Mode, a rebuilt simulation, coverage shells, smart routes, Stamina 2.0, custom music, texture packs and NFL 2K5 imports.">
+<meta name="description" content="What the Legacy Edition adds to All Pro Football 2K8, in seven sections: gameplay (pre-play adjustments, realistic penalties, home field advantage, stamina, ratings-driven play), offense (ball carriers, quarterbacks, catching, hot routes), defense (pass rush moves, stunts, reads, coverage shells), graphics (4K, shadows, ambient occlusion, color grading), customization (NFL 2K5 rosters and stadiums, texture and music editors, sliders), presentation (crowd, 2004 broadcast packages, stadium audio) and game modes (Coach Mode, Season, Playoffs, Practice, Situation).">
 <meta property="og:title" content="Features - All Pro Football 2K8: Legacy Edition">
-<meta property="og:description" content="What the Legacy Edition adds to All Pro Football 2K8: an open platform for roster, broadcast and era mods, native PC graphics, broadcast packages, Season Mode, a rebuilt simulation, coverage shells, smart routes, Stamina 2.0, custom music, texture packs and NFL 2K5 imports.">
+<meta property="og:description" content="What the Legacy Edition adds to All Pro Football 2K8, in seven sections: gameplay (pre-play adjustments, realistic penalties, home field advantage, stamina, ratings-driven play), offense (ball carriers, quarterbacks, catching, hot routes), defense (pass rush moves, stunts, reads, coverage shells), graphics (4K, shadows, ambient occlusion, color grading), customization (NFL 2K5 rosters and stadiums, texture and music editors, sliders), presentation (crowd, 2004 broadcast packages, stadium audio) and game modes (Coach Mode, Season, Playoffs, Practice, Situation).">
 <meta name="theme-color" content="#08080b">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -21,182 +21,881 @@
 <div class="page-head"><div class="wrap">
   <div class="label">Legacy Edition</div>
   <h1>Features</h1>
-  <p class="sub">What the Legacy Edition adds to All Pro Football 2K8, a fully open game built for roster, broadcast
-  and era mods. The <a href="guide.html">Guide</a> has every control and setting.</p>
+  <p class="sub">Everything the Legacy Edition adds to All Pro Football 2K8, a fully open game built for roster,
+  broadcast and era mods. The <a href="guide.html">Guide</a> covers every control and setting in detail.</p>
+  <nav class="cat-jump">
+    <a href="#gameplay">Gameplay</a><a href="#offense">Offense</a><a href="#defense">Defense</a><a href="#graphics">Graphics</a><a href="#customization">Customization</a><a href="#presentation">Presentation</a><a href="#game-modes">Game Modes</a>
+  </nav>
 </div></div>
 
 <div class="wrap">
-  <div class="feature" id="open">
-    <div><div class="label">Open platform</div><h2>Fully open APF 2K8</h2>
-      <p class="why">The Legacy Edition isn't one fixed season: it's a platform. Players are free to make and share
-      their own mods and rosters.</p></div>
+
+  <!-- ============================== GAMEPLAY ============================== -->
+  <h2 class="feature-cat" id="gameplay">Gameplay</h2>
+
+  <div class="feature" id="gameplay-overview">
+    <div><div class="label">Gameplay</div><h2>At a glance</h2></div>
     <div class="prose">
       <ul>
-        <li><a href="#rosters">Rosters</a>: every player, rating, look, team, coaching tendency and depth chart.</li>
-        <li><a href="#broadcast">Broadcasts</a>: network packages with their own graphics, replays and music.</li>
-        <li><a href="#eras">Eras</a>: the season the league, uniforms, ads and graphics follow.</li>
-        <li><a href="#textures">Textures and assets</a>: texture packs and the Texture and Asset Editor.</li>
+        <li>Pre-play adjustments: both sides adjust and react to what they see before the snap, and either one can be fooled.</li>
+        <li>Realistic penalties.</li>
+        <li>Home field advantage.</li>
+        <li>A stamina overhaul.</li>
+        <li>Ratings-driven play: a wider gap between elite and poor players, without abilities.</li>
       </ul>
-      <p>It ships with the NFL 2K5 roster as a celebration of 2K football's legacy.</p>
     </div>
   </div>
 
-  <div class="feature" id="rosters">
-    <div><div class="label">Open platform</div><h2>Rosters</h2></div>
+  <div class="feature" id="revamped">
+    <div><div class="label">Gameplay</div><h2>Grounded in football, driven by ratings</h2>
+      <p class="why">Many of All-Pro Football 2K8&#x27;s core systems did not behave like real football when the game shipped. Ratings barely changed what players did on the field, the CPU quarterback scored every route at once instead of reading the field, and defenders reacted to fakes and thrown balls almost identically regardless of their ability.</p></div>
     <div class="prose">
+      <p>Every revamped system is built on two principles:</p>
+<ul>
+<li>It follows real football principles: quarterbacks work through progressions, defenders are fooled by play action and pump fakes according to their discipline, linemen win and lose their matchups, and coaches call plays for the down, distance, score and clock.</li>
+<li>It is driven by the players&#x27; attributes. A rating does what its name says, and the difference between an elite player and an average one is large and visible on the field.</li>
+</ul>
+      <h3>Ratings that mean something</h3>
       <ul>
-        <li>The default roster is ESPN NFL 2K5's, celebrating 2K football's legacy.</li>
-        <li>Manage Rosters: every player with every rating; edit players, attributes and looks, release and trade.</li>
-        <li>Free Agents, per-team Coaching tendencies (saved with the roster) and depth charts for all 32 teams.</li>
-        <li>NFL 2K5 Roster Import: bring any ESPN NFL 2K5 roster or franchise (Xbox or PS2 save) into the game, with
-        names, positions, ratings, colleges, looks and equipment.</li>
-        <li>Team colours, logos and uniforms in the Texture and Asset Editor, so a roster can bring its own teams.</li>
+        <li>Players play at the ratings shown in the menus. The original game quietly raised whole teams: up to about
+        10 points for the side with better leaders on the field, up to 3 for its coach, and 20 for the defense on 4th
+        down. Those boosts are gone.</li>
+        <li>Leadership lifts teammates' Composure and Consistency instead. The quarterback moves the rest of the offense
+        by -5 to +7 points, and the best leader in each of the defensive line, the linebackers and the secondary moves
+        his group by -5 to +5.</li>
       </ul>
-      <figure class="shot"><img src="img/shots/rosters.jpg" alt="Manage Rosters with the NFL 2K5 roster" loading="lazy"><figcaption>Manage Rosters with the NFL 2K5 roster</figcaption></figure>
+      <h3>The revamped systems</h3>
+      <ul>
+        <li><a href="#qb">Quarterback Play</a>: progressions, reading coverage before and after the snap, and pocket
+        presence.</li>
+        <li><a href="#play-action">Play Action and Pump Fakes</a>: which defenders bite and how long they stay
+        fooled.</li>
+        <li><a href="#stamina">Stamina 2.0</a>: how players tire and recover, and how substitutions work.</li>
+        <li><a href="#play-calling">CPU Play Calling</a>: how CPU offenses and defenses call plays and adjust before the
+        snap.</li>
+        <li><a href="#pass-defense">CPU Pass Defense</a>: how defenders cover, play the ball and make or miss
+        plays.</li>
+        <li><a href="#line-play">Line Play</a>: blocking, pass rush moves and run defense.</li>
+        <li><a href="#ball-carriers">Ball Carriers</a>: how CPU runners read their blocks and use their moves.</li>
+        <li><a href="#kicking">Kicking</a>: realistic field goal and extra point accuracy.</li>
+        <li><a href="#sim">Simulated Games</a>, under Game Modes: the rebuilt engine behind every simulated Season
+        game.</li>
+      </ul>
     </div>
   </div>
 
-  <div class="feature" id="eras">
-    <div><div class="label">Open platform</div><h2>Eras</h2></div>
+  <div class="feature" id="play-calling">
+    <div><div class="label">Gameplay</div><h2>CPU Play Calling</h2>
+      <p class="why">CPU coaches call plays for the down, distance, score and clock, and CPU defenses read your offense
+      before every snap.</p></div>
     <div class="prose">
-      <p>The Era setting sets the season the league, uniforms, ads and graphics follow. The Legacy Edition ships with
-      2004, the NFL 2K5 season; other eras are open for mods. Season Mode already plays any real schedule from 2002 to
-      2020, with that year's playoff format.</p>
-      <figure class="shot"><img src="img/shots/era.jpg" alt="An era&#x27;s uniforms, field and stadium ads" loading="lazy"><figcaption>An era&#x27;s uniforms, field and stadium ads</figcaption></figure>
+      <h3>Offense</h3>
+<p>CPU offenses call plays for the down, distance, score and clock:</p>
+<ul>
+<li>They throw more inside the 10-yard line, run the ball to protect a late lead and throw when they are behind.</li>
+<li>On passing downs (second and 10 or more, third or fourth and 6 or more) they call more medium and deep passes, without passing more often overall.</li>
+<li>Mobile quarterbacks call slightly more designed runs.</li>
+<li>Plays are still chosen by how well they fit the situation, but the best-fitting play no longer dominates, so play calling has more variety.</li>
+<li>CPU teams kick the tying or go-ahead field goal late when their kicker is in range, and try long field goals at the end of a half or a game when the situation calls for it.</li>
+</ul>
+<h3>Defense</h3>
+<ul>
+<li>CPU defenses play soft prevent coverage with a late lead, and bring heavy fronts on third and fourth and short and at the goal line.</li>
+<li>They manage the clock and their timeouts like an NFL staff, for example stopping the clock when trailing late and not wasting timeouts when the game cannot be saved.</li>
+</ul>
+<h3>Reading your offense before the snap</h3>
+<p>Before every snap, the CPU defense reads your personnel, the strength of your formation and the play it expects. It sees through your offense more often when you give it away, for example with an empty or spread shotgun formation on a passing down, or a heavy set for a run. On a share of snaps it adjusts:</p>
+<ul>
+<li>It pinches the line and linebackers against an expected inside run, and spreads them against an outside run.</li>
+<li>It widens the linebackers against a quick pass, or slides them toward your strength against a dropback.</li>
+<li>It shows a pre-snap coverage shell (Cover 0 through Cover 4) chosen to answer what it read.</li>
+</ul>
+<h3>Team tendencies</h3>
+<p>Every team has its own tendencies under Rosters &gt; Coaching, and CPU teams call plays by them. Two rows control the defense&#x27;s pre-snap reads:</p>
+<ul>
+<li>Defensive Adjustment Frequency is the percentage of snaps on which that team&#x27;s defense adjusts. The 2004 defaults run from the Steelers at 92% down to the Saints at 30%.</li>
+<li>Defensive Adjustment IQ is how often that team&#x27;s defense reads your play correctly. At 50, the default, it reads about 65% of plays correctly. At 100 it reads about 78% correctly, and at 0 about 52%. It also sets how often the defense shows a coverage shell: 15% of snaps at 0 and 85% at 100. Each team&#x27;s default follows its 2004 defensive ranking, from the Steelers at 100 down to the Saints at 0.</li>
+</ul>
+    </div>
+  </div>
+
+  <div class="feature" id="stamina">
+    <div><div class="label">Gameplay</div><h2>Stamina 2.0</h2>
+      <p class="why">Game Options &gt; Stamina 2.0 (On) replaces the way players tire and recover. Turning it Off restores the original system. Turning Fatigue Off keeps every player fresh with either system.</p></div>
+    <div class="prose">
+      <h3>Why it was overhauled</h3>
+<p>In the game as it shipped in 2007:</p>
+<ul>
+<li>A sprint drained about 20 times as much energy as a jog, and a juke, spin or stiff arm drained over 40 times as much. Because players sprint on every play, running alone wore them out.</li>
+<li>Exhausted players kept half of their Speed and none of their Break Tackle, while tackling and coverage kept 80%. Late in games, the defense won most battles.</li>
+<li>The Stamina rating barely mattered.</li>
+</ul>
+<p>Now a sprint costs about 2.5 times as much as a jog, special moves cost about 2.7 times as much, and the Stamina rating counts.</p>
+<h3>Tired, not helpless</h3>
+<ul>
+<li>Ratings drop fairly as players tire. At 50% energy, a player loses at most 10% of his Speed and 15% of his Agility.</li>
+<li>Tired players make more mental errors and get hurt more often.</li>
+<li>Tired ball carriers fumble more: up to 1.75 times as often at half energy and 2.5 times as often when exhausted.</li>
+<li>Linemen tire the most, and quarterbacks and kickers tire the least.</li>
+</ul>
+<h3>Adrenaline</h3>
+<p>Every player plays the first 5 seconds of a play at the energy he had at the snap. Most of a play&#x27;s cost is paid when the whistle blows.</p>
+<h3>What tires a player</h3>
+<ul>
+<li>Every snap, according to the player&#x27;s role.</li>
+<li>Carrying the ball: each touch, each second with the ball and each tackle. Catches cost about half as much as carries.</li>
+<li>Quarterbacks: dropbacks and time in the pocket. Sacks cost more and rattle the quarterback, so his accuracy falls faster when he is tired for about four plays.</li>
+<li>Coverage: each second the quarterback holds the ball or the ball is in the air.</li>
+<li>Blocking, which costs more for the lighter player in the matchup.</li>
+</ul>
+<h3>The Stamina rating and recovery</h3>
+<p>Players with a high Stamina rating tire more slowly and recover faster between plays. A loud home crowd helps its own team recover.</p>
+<h3>Seeing it</h3>
+<p>On the play-call screen, a player&#x27;s icon turns white as he tires, yellow below 85% energy and dark red below 60%.</p>
+<h3>Substitutions</h3>
+<ul>
+<li>Sub Out and Sub In count from 50%. The default Sub Out of 30% means a player comes out at 65% energy, and the default Sub In of 85% means he returns at 92.5%.</li>
+<li>Big Play Subs (On, in Auto Substitutions): in the red zone, on short third and fourth downs, and late in close games, starters stay in longer and return sooner.</li>
+</ul>
+<h3>Sliders</h3>
+<p>Gameplay Sliders &gt; Human Stamina and CPU Stamina: a higher value makes players tire more slowly.</p>
+    </div>
+  </div>
+
+  <div class="feature" id="kicking">
+    <div><div class="label">Gameplay</div><h2>Kicking and special teams</h2></div>
+    <div class="prose">
+      <h3>Realistic accuracy</h3>
+<p>Field goals and extra points miss at realistic rates. Every kick drifts off line by a random amount based on the kicker&#x27;s Kick Accuracy and the distance of the kick, tuned to real NFL results from 2004 through 2007:</p>
+<ul>
+<li>About 96% from 20 to 29 yards, 86% from 30 to 39 yards, 73% from 40 to 49 yards, and 52% from 50 yards and beyond.</li>
+<li>An average kicker makes about 87% from 35 yards and 74% from 45 yards. A top kicker makes about 95% and 85%, and a poor kicker about 69% and 54%.</li>
+<li>Your own kicks drift a little less, because your aim and timing can also cause a miss.</li>
+</ul>
+      <h3>Special teams</h3>
+      <ul>
+        <li>Kick power matters more, and CPU teams kick directional kickoffs and directional and coffin-corner
+        punts.</li>
+        <li>Kick and punt returns were rebuilt: jammers hold up the gunners, vice and wedge blockers line up as drawn,
+        and each blocker picks up the most dangerous coverage man.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="other-additions">
+    <div><div class="label">Gameplay</div><h2>Other Additions</h2></div>
+    <div class="prose">
+      <ul>
+<li>Defense: hold LT to strafe, side-stepping while facing the offense.</li>
+<li>Offense: in No Huddle, Y on the play-call screen lists medium and deep sideline passes.</li>
+<li>Pause &gt; Game Plan &gt; Depth Chart works in the middle of a game.</li>
+<li>Larger defensive playbooks, with more man and zone blitzes and QB spies who shadow the quarterback.</li>
+<li>On a flipped play, the receiver buttons are assigned X, LB, RB, Y and B from left to right, as seen from behind the offense, so the buttons always match the field.</li>
+</ul>
+    </div>
+  </div>
+
+  <!-- ============================== OFFENSE ============================== -->
+  <h2 class="feature-cat" id="offense">Offense</h2>
+
+  <div class="feature" id="offense-overview">
+    <div><div class="label">Offense</div><h2>At a glance</h2></div>
+    <div class="prose">
+      <ul>
+        <li>Revamped ball carrier pathing and special moves.</li>
+        <li>QB behavior: progressions, pocket movement, scrambles, avoidance and touch.</li>
+        <li>QB adjustments.</li>
+        <li>Catching animations locked behind ratings.</li>
+        <li>Protect the ball.</li>
+        <li>A new hot route system with new routes, smart routes and a hot route lock: no audibles until the QB is set.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="qb">
+    <div><div class="label">Offense</div><h2>Quarterback Play</h2>
+      <p class="why">The original CPU quarterback did not read the field. From half a second after the snap, it scored points along every receiver&#x27;s route using the defenders&#x27; true positions and threw to the best spot. It had no progression and no read error, and its ratings barely changed its decisions.</p></div>
+    <div class="prose">
+      <h3>Real progressions</h3>
+<p>The CPU quarterback now reads one receiver at a time, starting with the play&#x27;s first read and moving through the progression. Pass Read Coverage sets the pace: a 99 works through every receiver in about 1.5 seconds, while a 65 can stare at his first read for almost 2 seconds. Top targets, judged by their Catching and Route Running, see the ball more often.</p>
+<h3>Reading coverage after the snap</h3>
+<ul>
+<li>A quarterback with low Pass Read Coverage misjudges coverage. He sees less of a defender closing on the ball and spots fewer open receivers, which leads to more incompletions and interceptions in tight windows.</li>
+<li>A quarterback with high Pass Read Coverage is patient and careful, and finds more open receivers.</li>
+<li>Quarterbacks judge coverage by who can actually reach the ball. A defender with his back turned or running the wrong way counts for less, and a fast defender breaking on the ball counts for more. Better readers judge this more accurately.</li>
+</ul>
+<h3>Reading the defense before the snap</h3>
+<p>Before every snap, the CPU quarterback reads the defense&#x27;s real call and may misread it. Pass Read Coverage and Composure decide how often he sees through a disguise. Against a typical disguise, a quarterback rated 99 in both reads it correctly about 85% of the time, a 90 about 76%, an 80 about 66%, a 70 about 56%, and a 60 about 46%.</p>
+<ul>
+<li>A good reader audibles into a play that beats the coverage and the blitz, or hot routes a receiver to what the coverage gives up.</li>
+<li>A poor reader can misread a disguised look and audible right into a trap, or hesitate and keep a bad play.</li>
+<li>The quarterback also sets the pass protection: he slides the line toward an edge blitz or keeps extra blockers in against an all-out blitz.</li>
+<li>The chance to audible rises smoothly with Pass Read Coverage instead of only for the very best quarterbacks.</li>
+</ul>
+<h3>The pocket</h3>
+<ul>
+<li>CPU quarterbacks feel the rush sooner, including rushers who are still engaged with a blocker. Composure and Pass Read Coverage decide how early.</li>
+<li>They step up, slide or drop away from a free rusher, and leave a collapsing pocket instead of standing in for the sack. With nowhere to go, they throw the ball away or go down to protect the ball.</li>
+<li>Scrambling follows the Scramble rating, so quarterbacks like Michael Vick and Donovan McNabb tuck the ball and run far more often than pocket passers.</li>
+</ul>
+<h3>Consistency and composure</h3>
+<ul>
+<li>Consistency is a real chance of a slump on each play. A quarterback with 60 Consistency slumps on about 40% of plays, and a 99 never does.</li>
+<li>Pass Accuracy and Composure matter more, especially on third down, in the red zone and late in close games.</li>
+</ul>
+<h3>Hard counts and free plays</h3>
+<p>CPU quarterbacks use hard counts to draw the defense offside. When a defender jumps, a quarterback with good Pass Read Coverage and Composure snaps the ball right away to draw the flag: about 8% of the time at 50, 40% at 70 and 72% at 90. On that free play, he looks deep.</p>
+    </div>
+  </div>
+
+  <div class="feature" id="ball-carriers">
+    <div><div class="label">Offense</div><h2>Ball Carriers</h2></div>
+    <div class="prose">
+      <h3>Reading the blocks</h3>
+<p>CPU ball carriers were overhauled to run like real backs:</p>
+<ul>
+<li>They run north and south first instead of drifting toward the sideline.</li>
+<li>They look across the whole field, predict how the holes will develop and cut back when the lane is there.</li>
+<li>They follow the run type: inside runs hit the hole quickly, outside runs press the edge and run along the sideline instead of turning upfield too early, and draws wait for the line to set up.</li>
+<li>Agility, Composure, Consistency and Cutback Ability set how well a runner sees the field, and Agility sets how sharply he cuts.</li>
+</ul>
+<h3>Moves</h3>
+<ul>
+<li>CPU ball carriers use the full set of moves: double jukes, stutter steps, jab steps, a juke into a spin, stiff arms and shoulder charges in traffic. The moves are chosen by where the defender is and by the runner&#x27;s Agility, Power and Break Tackle.</li>
+<li>Jukes and spins can fake defenders. A runner&#x27;s Agility against the defender&#x27;s Agility and Tackling decides how often, and a faked defender stumbles and tackles worse.</li>
+<li>Near the first-down marker or the goal line, with a hit coming, a runner dives for the extra yards. Dives scale with Jumping: about 3 yards at 50 and 4.5 yards at 99.</li>
+<li>CPU runners cover the ball with both hands when tacklers close in, and to protect a late lead in the fourth quarter.</li>
+</ul>
+    </div>
+  </div>
+
+  <div class="feature" id="hot-routes">
+    <div><div class="label">Offense</div><h2>Hot Routes</h2>
+      <p class="why">Hot routes, smart routes that break off the first-down marker, and double moves.</p></div>
+    <div class="prose">
+      <h3>Calling One</h3>
+<p>On offense, before the snap:</p>
+<ol>
+<li>Push the right stick in a direction to choose a route.</li>
+<li>Press the button of the receiver who should run it.</li>
+</ol>
+<p>Tapping the stick and the button gives a normal hot route.</p>
+<h3>Smart routes (hold the receiver&#x27;s button)</h3>
+<p>Hold the receiver&#x27;s button for half a second, and the route breaks off the first-down marker instead of a fixed depth:</p>
+<ul>
+<li>Ins and outs break 1 yard past the marker.</li>
+<li>Posts and corners break 2 yards short of the marker.</li>
+<li>Curls break 4 yards past the marker.</li>
+<li>When it is goal to go, the routes break off the goal line instead.</li>
+</ul>
+<h3>Double moves (hold the right stick)</h3>
+<p>Hold the right stick for half a second, and the receiver fakes the opposite cut before running the route:</p>
+<ul>
+<li>In becomes out-and-in, and out becomes in-and-out.</li>
+<li>Corner becomes post-corner, and post becomes corner-post.</li>
+</ul>
+<p>The stick hold counts for 5 seconds. Hold both the stick and the button for a smart double move.</p>
+<h3>Hot Route Lock</h3>
+<p>Game Options &gt; Hot Route Lock (On) prevents hot routes and audibles until the quarterback is set, and allows only one at a time. In the original game, quick flicks could stack several calls at once.</p>
+    </div>
+  </div>
+
+  <div class="feature" id="protect-ball">
+    <div><div class="label">Offense</div><h2>Protecting the Ball</h2></div>
+    <div class="prose">
+      <h3>Covering up</h3>
+<p>While carrying the ball, hold LB and RB together to cover the ball with both hands. Release either button to carry the ball normally again.</p>
+<ul>
+<li>Fumbles are 75% less likely while you cover up, but they are not impossible.</li>
+<li>You run a little slower, and you cannot use stiff arms or special moves.</li>
+<li>Cover up before the hit. Pressing LB and RB after a tackle has started does nothing.</li>
+<li>Pressing one bumper alone is still a stiff arm.</li>
+<li>Quarterbacks can only cover up after crossing the line of scrimmage.</li>
+</ul>
+<h3>CPU ball carriers</h3>
+<p>CPU ball carriers cover up when tacklers close in and when protecting a late lead in the fourth quarter. They do not cover up on clear breakaways.</p>
+    </div>
+  </div>
+
+  <!-- ============================== DEFENSE ============================== -->
+  <h2 class="feature-cat" id="defense">Defense</h2>
+
+  <div class="feature" id="defense-overview">
+    <div><div class="label">Defense</div><h2>At a glance</h2></div>
+    <div class="prose">
+      <ul>
+        <li>CPU pass rushers use pass rush moves.</li>
+        <li>New defensive stunts.</li>
+        <li>Defensive reads and adjustments to the offense.</li>
+        <li>New defensive adjustment frequency and IQ.</li>
+        <li>Play action and pump fake discipline.</li>
+        <li>Pre-select coverage shells.</li>
+        <li>More knockouts for big hitters and airborne collisions.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="line-play">
+    <div><div class="label">Defense</div><h2>Line Play</h2>
+      <p class="why">Linemen win and lose their matchups by their ratings, in pass protection and in the run game.</p>
+    </div>
+    <div class="prose">
+      <h3>Pass protection and the pass rush</h3>
+<ul>
+<li>The gap between great and poor linemen is much larger. An elite pass blocker holds a weak rusher far longer, and a weak blocker loses to an elite rusher almost at once.</li>
+<li>CPU pass rushers choose their moves by style instead of at random. They use the moves they own first, strong rushers use the club, and quick rushers use the swim and the spin.</li>
+<li>Elite, aggressive rushers make their first move the moment they meet the blocker, and the weakest rushers still try a move every 3 to 4 seconds. On average, rushers now try about 3.7 moves per pass play, compared with 1.4 before.</li>
+</ul>
+<h3>Run blocking and run defense</h3>
+<ul>
+<li>On running plays, how long a lineman holds his block depends on his Run Blocking against the defender&#x27;s Run Coverage. In the original game, run-blocking outcomes ignored the ratings.</li>
+<li>Getting off a block depends on the defender&#x27;s Run Coverage against the blocker&#x27;s Run Blocking. An elite defender beats a weak blocker almost at once, and an average one stays blocked by a good blocker for most of a second.</li>
+<li>Poor run defenders react to the run later, and run defenders use pass rush moves on running plays as well.</li>
+</ul>
+    </div>
+  </div>
+
+  <div class="feature" id="pass-defense">
+    <div><div class="label">Defense</div><h2>CPU Pass Defense and Catching</h2>
+      <p class="why">Great cover men play like great cover men, and weaker defenders make the mistakes real defenders
+      make.</p></div>
+    <div class="prose">
+      <h3>Coverage</h3>
+<ul>
+<li>The gap between great and poor cover men is much larger. Tight coverage by an elite defender takes far more away from a catch.</li>
+<li>Poor defenders react to route breaks later: about a third of a second late at 60 Pass Coverage, and almost instantly at 99.</li>
+<li>Poor defenders chase a thrown ball more slowly: at 92% of their speed at 60, and at full speed at 99.</li>
+<li>Elite route runners get more separation at the break of their routes, and poor route runners get less.</li>
+</ul>
+<h3>Playing the ball</h3>
+<p>CPU defenders now make the mistakes real defenders make, and the better the defender, the fewer mistakes he makes:</p>
+<ul>
+<li>A defender sometimes misjudges a thrown ball. He overruns it, pulls up short or plays the wrong shoulder. A defender rated 99 in Pass Coverage and Composure does this about 2% of the time, and one rated 80 about 32% of the time.</li>
+<li>A defender who gets to the ball sometimes mistimes the swat or the interception and the ball goes by: about 3% of the time at 99, 23% at 80 and 31% at 60.</li>
+<li>Forty percent of the interceptions CPU defenders would have made are knocked down or tipped instead, so interception totals are realistic.</li>
+</ul>
+<p>Elite defenders barely change. These rules apply to CPU-controlled defenders, not the defender you control.</p>
+<h3>Tackling</h3>
+<p>Strength and Tackling matter much more when a tackle is contested. Strong ball carriers break tackles from weak or light tacklers, often cornerbacks, far more often than from strong linebackers, while a cornerback who tackles well still holds up.</p>
+      <h3>Catching</h3>
+      <ul>
+        <li>Defenders at the ball use real swat animations, and some interception tries are bobbled and dropped.</li>
+        <li>Harder catches follow the Catching rating shown in the menus: jumping catches from 60, diving from 75,
+        acrobatic and sideline catches from 80 and one-handed catches from 85.</li>
+        <li>Big hitters with high Tackling and Strength jar more catches loose over the middle.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="play-action">
+    <div><div class="label">Defense</div><h2>Play Action and Pump Fakes</h2>
+      <p class="why">In the original game, defenders only checked a fake if their assignment had a step for it, so real play-action handoffs often fooled nobody, and the sliders did little. Pump fakes were mixed up with play action, so a pump could send the whole defense after the running back.</p></div>
+    <div class="prose">
+      <h3>Play action</h3>
+<p>When the quarterback fakes the handoff, every defender is checked to see whether he bites:</p>
+<ul>
+<li>Play Action Discipline sets the base rate. At 0 every defender bites, and at 100 no one does. At 50, the rate is realistic.</li>
+<li>Linebackers and defensive linemen bite most often, safeties less, and cornerbacks least.</li>
+<li>A defender&#x27;s Run Coverage and Composure help him resist the fake.</li>
+<li>A better running back sells the fake to more defenders.</li>
+<li>The situation matters: defenders bite more on running downs and when they are in the box.</li>
+</ul>
+<p>A defender who bites runs at the back who took the fake and tries to tackle him. Play Action Recovery sets how long he stays fooled: about 4 seconds at 0, about 1 second at 50 and 0.2 seconds at 100. When that time is up, he returns to his assignment.</p>
+<h3>Pump fakes</h3>
+<p>A pump fake is read only by the pass defenders, not by the running game:</p>
+<ul>
+<li>A defender&#x27;s chance to bite comes from his Pass Coverage and Composure. The best cover men in the league bite the least, and weak cover men bite much more often.</li>
+<li>A quarterback with high Pass Read Coverage, or with the Deception ability, raises the chance for every defender, because he sells the pump better.</li>
+<li>Pumping toward an elite receiver, rated 80 overall or higher, makes defenders slightly more likely to bite. Pumping toward a receiver rated under 70 makes them less likely.</li>
+<li>Pump Fake Discipline sets the base rate for all defenders.</li>
+</ul>
+<p>A defender who bites stumbles and briefly chases the receiver the quarterback faked to. Pump Fake Recovery sets how long he stays fooled: 2 seconds at 0, half a second at 50 and 0.2 seconds at 100. Good cover men recover sooner.</p>
+    </div>
+  </div>
+
+  <div class="feature" id="coverage-shells">
+    <div><div class="label">Defense</div><h2>Coverage Shells</h2>
+      <p class="why">Disguise your coverage before the snap, and move your zones, man defenders and safeties where you
+      want them.</p></div>
+    <div class="prose">
+      <h3>Picking a shell</h3>
+<p>On the defensive play-call screen, press LB to cycle through Base, Cover 1, Cover 2, Cover 3, Cover 0 and Cover 4. The shell you choose is shown at the left of the header.</p>
+<ul>
+<li>Only the alignment of the secondary changes. Every player keeps the assignment from the play you called, so you can show Cover 2 and play the call.</li>
+<li>The shell resets to Base on every play.</li>
+<li>Shells work in Coach Mode, and the CPU will not override your choice.</li>
+<li>CPU defenses also choose shells and adjustments based on the down, distance, score and clock.</li>
+</ul>
+<h3>Adjusting zones and man coverage (LT and the right stick)</h3>
+<p>Before the snap, hold LT and flick the right stick, returning it to the center between flicks:</p>
+<ul>
+<li>Up: zones play 3 yards deeper, and man defenders play over the top.</li>
+<li>Down: zones play 3 yards shallower, and man defenders play underneath.</li>
+<li>Right or left: zones move 3 yards toward the sideline or toward the middle of the field.</li>
+</ul>
+<p>Flicks add up to 12 yards deeper or shallower and 9 yards wider or narrower. Safeties use RT instead.</p>
+<h3>Adjusting the safeties (RT and the right stick)</h3>
+<ul>
+<li>Up or down: the safeties play 2.5 yards deeper or shallower.</li>
+<li>Left or right: the safeties pinch in or spread out 1.5 yards at a time.</li>
+</ul>
+<h3>Seeing your adjustments</h3>
+<p>Hold LT or RT before the snap to show player names and your play art, which follows your adjustments. The CPU offense&#x27;s routes stay hidden. Holding LT and RT together does nothing.</p>
+      <figure class="shot empty"><div class="shot-box"><span class="shot-tag">SCREENSHOT</span><span class="shot-what">The defensive play call with a coverage shell picked</span><code>img/shots/coverage-shell.jpg</code></div></figure>
+    </div>
+  </div>
+
+  <!-- ============================== GRAPHICS ============================== -->
+  <h2 class="feature-cat" id="graphics">Graphics</h2>
+
+  <div class="feature" id="graphics-overview">
+    <div><div class="label">Graphics</div><h2>At a glance</h2></div>
+    <div class="prose">
+      <ul>
+        <li>4K and higher resolutions.</li>
+        <li>Real-time shadows.</li>
+        <li>Ambient occlusion and anti-aliasing.</li>
+        <li>Color grading.</li>
+      </ul>
     </div>
   </div>
 
   <div class="feature" id="pc">
-    <div><div class="label">Platform</div><h2>Native on PC</h2></div>
+    <div><div class="label">Graphics</div><h2>Native on PC</h2>
+      <p class="why">Your copy of the Xbox 360 game is statically recompiled on your own PC with the ReXGlue SDK into
+      a native Windows program.</p></div>
     <div class="prose">
-      <p>Your copy of the Xbox 360 game is statically recompiled on your own PC with the ReXGlue SDK into a native
-      Windows program. Then the
-      Legacy Edition adds:</p>
+      <p>On top of the recompiled game, the Legacy Edition adds:</p>
       <ul>
-        <li>Internal resolution from 720p up to 4K and beyond, anti-aliasing, anisotropic filtering, fullscreen or
-        windowed, and wide or ultrawide screens (letterboxed or stretched).</li>
+        <li>An internal resolution from 720p up to 4K and beyond, anti-aliasing, anisotropic filtering, fullscreen or
+        windowed display, and support for wide and ultrawide screens, either letterboxed or stretched.</li>
         <li>Scene effects: real-time sun shadows, ambient occlusion, bounce light, bloom, sun shafts, sharpening and
         filmic tone mapping.</li>
-        <li>Color grades from Natural and Vivid to Vintage Film, VHS and CRT Broadcast.</li>
-        <li>The Launcher: every setting in one window, with Performance, Balanced and Quality presets, texture pack
-        switches and the built-in tutorials. The same settings are in the game under Options &gt; Video Settings.</li>
+        <li>Color grades that range from Natural and Vivid to Vintage Film, VHS and CRT Broadcast.</li>
+        <li>Performance, Balanced and Quality presets in the Launcher. The same settings are available in the game
+        under Options &gt; Video Settings.</li>
+        <li>Faster launches, with texture packs kept ready on disk, and menus a quarter faster.</li>
       </ul>
       <figure class="shot"><img src="img/shots/graphics.jpg" alt="Sun shadows, ambient occlusion and bloom at 2x internal resolution" loading="lazy"><figcaption>Sun shadows, ambient occlusion and bloom at 2x internal resolution</figcaption></figure>
     </div>
   </div>
 
-  <div class="feature" id="broadcast">
-    <div><div class="label">Presentation</div><h2>TV broadcast packages</h2></div>
+  <div class="feature" id="lighting">
+    <div><div class="label">Graphics</div><h2>Lighting</h2></div>
     <div class="prose">
-      <p>Each game looks like a TV broadcast, and the packages are open for mods. It ships with ESPN, FOX, CBS and ABC
-      packages in their 2004 style; each has its own:</p>
       <ul>
-        <li>score bar;</li>
-        <li>team intros, key players, coin toss, penalty and challenge graphics, and quarter-break cards;</li>
-        <li>replay transitions, including a bumper before a replay challenge;</li>
-        <li>wind graphic and kick timing panel;</li>
-        <li>play-call screen and HUD colours.</li>
+        <li>Day, Afternoon and Night games are each lit their own way, with the afternoon's low sun and brighter
+        shade.</li>
+        <li>Domes look the same at any time of day.</li>
+        <li>Rain and snow brighten uniforms and gear.</li>
+        <li>Outdoor fields no longer shimmer with distance fog, baked field shadows are lighter, and worn turf is graded
+        like the grass.</li>
       </ul>
-      <p>Fans in the stands wear the teams' colours, and stadiums take on the home team's colours.</p>
+    </div>
+  </div>
+
+  <div class="feature" id="hd">
+    <div><div class="label">Graphics</div><h2>HD fields and uniforms</h2></div>
+    <div class="prose">
+      <ul>
+        <li>New 4x-resolution field grass with blade grain and natural color patches.</li>
+        <li>Vivid end zones and midfield logos.</li>
+        <li>2004 jersey mesh, uniforms and the Wilson football.</li>
+        <li>Wider jersey numbers, and Helmet Logo Size from 50% to 130%.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="stadiums">
+    <div><div class="label">Graphics</div><h2>Stadiums in home colors</h2></div>
+    <div class="prose">
+      <ul>
+        <li>Walls, tunnels, goal post pads and concession awnings take on the home team's colors.</li>
+        <li>Hanging team banners for all 32 teams.</li>
+        <li>A Gatorade sideline, with its coolers, bottles and cups.</li>
+        <li>2004 sponsor signs, a Mitsubishi badge under the scoreboard and cleaner concourse signs.</li>
+      </ul>
+      <figure class="shot"><img src="img/shots/stadium.jpg" alt="A stadium in the home team&#x27;s colors, with sun shadows" loading="lazy"><figcaption>A stadium in the home team&#x27;s colors, with sun shadows</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="feature" id="faces">
+    <div><div class="label">Graphics</div><h2>Remastered faces</h2></div>
+    <div class="prose">
+      <ul>
+        <li>All 36 generic player faces remastered at twice the resolution.</li>
+        <li>New hair, from buzz cuts and fades to waves and flat tops.</li>
+        <li>Stubble, goatees, circle beards and full beards.</li>
+        <li>The optional <a href="#revolution">Revolution helmet</a> from your own NFL 2K5 disc.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ============================== CUSTOMIZATION ============================== -->
+  <h2 class="feature-cat" id="customization">Customization</h2>
+
+  <div class="feature" id="customization-overview">
+    <div><div class="label">Customization</div><h2>At a glance</h2></div>
+    <div class="prose">
+      <ul>
+        <li>NFL 2K5 roster and asset import.</li>
+        <li>Real NFL stadiums imported from NFL 2K5.</li>
+        <li>A built-in texture editing and replacement tool.</li>
+        <li>A custom music editor for the PA, the broadcast and the menus, with PA cues and a visual editor.</li>
+        <li>Expanded sliders, per-position sliders and parity levels.</li>
+        <li>Expanded coaching sliders for run vs pass, deep vs short, defensive IQ and 4th down rates.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="open">
+    <div><div class="label">Customization</div><h2>A fully open APF 2K8</h2>
+      <p class="why">The Legacy Edition is not one fixed season. It is a platform that you are free to build on, with
+      your own mods and rosters to share.</p></div>
+    <div class="prose">
+      <ul>
+        <li><a href="#rosters">Rosters</a>: every player, rating, appearance, team, coaching tendency and depth chart
+        can be edited.</li>
+        <li><a href="#broadcast">Broadcasts</a>: network packages with their own graphics, replay transitions and
+        music.</li>
+        <li><a href="#eras">Eras</a>: the season that the league, uniforms, stadium advertising and TV graphics are
+        styled after.</li>
+        <li><a href="#textures">Textures and assets</a>: texture packs and the Texture and Asset Editor.</li>
+      </ul>
+      <p>The Legacy Edition ships with the NFL 2K5 roster as a celebration of 2K football's legacy.</p>
+    </div>
+  </div>
+
+  <div class="feature" id="rosters">
+    <div><div class="label">Customization</div><h2>Rosters</h2>
+      <p class="why">The default roster is ESPN NFL 2K5's. Every part of it can be edited or replaced.</p></div>
+    <div class="prose">
+      <ul>
+<li>Manage Rosters shows a team&#x27;s players with every rating. LT and RT change the team, LB and RB change the position, and Y changes the sort. Press A on a player to edit the player, edit attributes, release the player or make a trade. (R) marks a player on the reserve list.</li>
+<li>Free Agents, on the Manage Rosters screen, lists every player without a team, including players brought in by an NFL 2K5 roster import.</li>
+<li>Coaching holds each team&#x27;s tendencies, which are saved with the roster. CPU teams call plays by these tendencies.</li>
+<li>Depth Charts lets any player except a kicker or punter play out of position.</li>
+</ul>
+<p>The game asks whether to save the roster when you leave.</p>
+      <p>Every player has a Star Card. Edit Player adds Hair, Helmet and Face Shield rows, legend heads keep the
+      player's own skin tone and face shape, and Edit QB Animations sets a quarterback's throwing motion and pocket
+      stance.</p>
+      <h3>NFL 2K5 Roster Import</h3>
+      <p>The import brings an ESPN NFL 2K5 roster or franchise into the game: names, positions, jersey numbers, heights and weights, ratings, colleges, appearance and equipment. Depth charts are set by overall rating, and extra players become reserves.</p>
+      <p>Xbox saves and PS2 saves are both supported, and face masks are matched by shape. Team colors, logos and
+      uniforms are edited in the Texture and Asset Editor, so a roster can bring its own teams with it.</p>
+      <figure class="shot"><img src="img/shots/rosters.jpg" alt="Manage Rosters with the NFL 2K5 roster" loading="lazy"><figcaption>Manage Rosters with the NFL 2K5 roster</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="feature" id="revolution">
+    <div><div class="label">Customization</div><h2>Revolution Helmet</h2>
+      <p class="why">The Riddell Revolution helmet from ESPN NFL 2K5, with its 12 face masks and its visor. Without it, everyone wears the standard helmet.</p>
+<p class="why">NFL 2K5&#x27;s recordings of the NFL names, by the same announcers: the teams&#x27; nicknames and nearly 1,800 players. Without them the commentary skips sentences that name an NFL team, and calls players by surname or number.</p>
+<p class="why">NFL 2K5&#x27;s 31 team stadiums, rebuilt with stepped seating, new lighting and the game&#x27;s own crowd and ads. Each NFL team plays at home in its own stadium, and the stadiums no team uses now (Texas Stadium, Giants Stadium and others) are added to the Stadium list. Without them, every team plays in the stadiums the game came with.</p>
+<p class="why">All three are optional, and you can import any one alone.</p></div>
+    <div class="prose">
+      <h3>What you need</h3>
+<ul>
+<li>Your own copy of ESPN NFL 2K5 for the original Xbox (US version), as a disc image (.iso). These are NFL 2K5&#x27;s own, so they cannot be included in the download. A PS2 copy will not work.</li>
+<li>Python 3 with numpy and Pillow. To install them, run: python -m pip install numpy Pillow</li>
+</ul>
+<h3>Importing</h3>
+<ol>
+<li>Open the Texture and Asset Editor and go to NFL 2K5 Importer.</li>
+<li>Tick what you want, click Import from my NFL 2K5 disc and choose your .iso.</li>
+<li>Wait. The commentary takes about half a minute. The helmet takes three to four minutes: the editor fits it to the game and moves the helmet shadow on the heads to match. The stadiums take about an hour, longer on a slower PC, and need about 12 GB free while they are built (it is cleared away afterwards); if they stop partway, import them again to carry on. The tab shows Installed when each is done.</li>
+<li>If the game was open, close it and start it again.</li>
+</ol>
+<p>You only do this once. The .iso is never changed, and you can delete it afterwards. Building the game again keeps all three.</p>
+<h3>Wearing the helmet</h3>
+<p>In the game, go to Edit Player &gt; Equipment &gt; Helmet and choose Revolution. Players the roster already lists with a Revolution wear it right away.</p>
+    </div>
+  </div>
+
+  <div class="feature" id="textures">
+    <div><div class="label">Customization</div><h2>Textures and assets</h2></div>
+    <div class="prose">
+      <p>Texture packs provide new or high-definition art for uniforms, the field, logos, banners, advertising, the ball and more.</p>
+      <p>Each pack switches on or off in the Launcher, and packs are plain folders of images, so anyone can make one and
+      share it.</p>
+      <h3>The Texture and Asset Editor</h3>
+      <p>The Texture and Asset Editor edits logos, uniforms, equipment, team colors and legend faces, and it shows your
+      changes in the running game within a second. Press F10 in the game to capture any texture for it.</p>
+      <figure class="shot"><img src="img/shots/texture-editor.jpg" alt="The Texture and Asset Editor beside the running game" loading="lazy"><figcaption>The Texture and Asset Editor beside the running game</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="feature" id="music">
+    <div><div class="label">Customization</div><h2>Custom music</h2>
+      <p class="why">Your own MP3s in the menus, over the stadium PA with a real stadium echo, or as each network's TV
+      music.</p></div>
+    <div class="prose">
+      <h3>Adding songs</h3>
+<ol>
+<li>Click CUSTOM MUSIC EDITOR on the left side of the Launcher.</li>
+<li>Click ADD SONGS... to pick MP3 files, or OPEN MUSIC FOLDER to copy them into the music folder beside your game folder.</li>
+<li>Choose how each song is used, then click SAVE or press Ctrl+S.</li>
+</ol>
+<p>Restart the game to hear your changes.</p>
+<h3>How a song is used</h3>
+<ul>
+<li>MENUS + STADIUM plays the song in the menus and over the stadium PA.</li>
+<li>MENUS ONLY plays the song in the menus and never over the PA.</li>
+<li>STADIUM ONLY plays the song over the PA only.</li>
+<li>BROADCAST plays the song as TV music for the networks you tick.</li>
+</ul>
+<h3>PA situations</h3>
+<p>A stadium song can be limited to certain PA moments: Home First Down, Defensive Third Down, Home Touchdown, Home Field Goal and Big Play. After such a play, the PA plays one of the songs tagged for it. A song with no situations ticked plays after any play that has no songs of its own.</p>
+<h3>The PA clip</h3>
+<p>Drag the timeline, or nudge it, to set where the PA clip starts. PREVIEW PA CUE plays the clip with the stadium echo, PLAY TRACK plays from the point you right-click, and the space bar plays or stops the song.</p>
+<h3>In the game</h3>
+<p>Options &gt; Custom Music Editor has the same choices, plus PA Start, Play Full Track and Preview PA Cue.</p>
+      <p>Every song is brought to the same loudness, and Streamer Mode, under Presentation, swaps your songs for the
+      game's own music.</p>
+      <figure class="shot"><img src="img/shots/music-editor.jpg" alt="The Custom Music Editor" loading="lazy"><figcaption>The Custom Music Editor</figcaption></figure>
+    </div>
+  </div>
+
+  <div class="feature" id="launcher">
+    <div><div class="label">Customization</div><h2>The Launcher</h2></div>
+    <div class="prose">
+      <p>The DISPLAY, GRAPHICS, TEXTURES and BROADCAST tabs hold the game&#x27;s video, texture and presentation options. Changes save the moment you make them.</p>
+<ul>
+<li>Click the arrows beside a setting to step through its choices, or click the value itself to open the full list.</li>
+<li>A gold dot beside a setting means it has been changed from its default value.</li>
+<li>Point at any setting to read a description of what it does in the panel above the PLAY button.</li>
+<li>The same settings are available inside the game under Options &gt; Video Settings. The Launcher and the game share one settings file, so a change made in one place appears in the other.</li>
+</ul>
+      <ul>
+<li>APF 2K8 LE - Launcher opens this window.</li>
+<li>APF 2K8 LE - Quick Start starts the game immediately with the Launcher&#x27;s current settings, without opening the Launcher.</li>
+<li>APF 2K8 LE - Custom Music Editor and APF 2K8 LE - Texture and Asset Editor open those tools directly.</li>
+</ul>
+    </div>
+  </div>
+
+  <!-- ============================== PRESENTATION ============================== -->
+  <h2 class="feature-cat" id="presentation">Presentation</h2>
+
+  <div class="feature" id="presentation-overview">
+    <div><div class="label">Presentation</div><h2>At a glance</h2></div>
+    <div class="prose">
+      <ul>
+        <li>A crowd that reacts to the action on the field and to breakaways, and gets louder on away possessions.</li>
+        <li>Broadcast options: ESPN, ABC, CBS and FOX, each with its own 2004-style score bug, wipes, overlays and stats.</li>
+        <li>Custom music for in-game situations.</li>
+        <li>Enhanced stadium audio with realistic reverb, and different profiles for domes and outdoor stadiums.</li>
+        <li>Audio profiles for headphones, speakers or surround headphones.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="broadcast">
+    <div><div class="label">Presentation</div><h2>Broadcast packages</h2>
+      <p class="why">ESPN, FOX, CBS and ABC's Monday Night Football, each in its 2004 style. The packages are open to
+      mods.</p></div>
+    <div class="prose">
+      <h3>Choosing a network</h3>
+<p>Set the network on the Launcher&#x27;s BROADCAST tab with Broadcast Network: ESPN, FOX, CBS or ABC, each in its 2004 style. Inside the game, the same choice is under Options &gt; Video Settings. The BROADCAST tab sets the defaults the game starts with, and a change made in Video Settings is saved to the same file.</p>
+<h3>What the package changes</h3>
+<p>The network you pick is used for every broadcast graphic in the game:</p>
+<ul>
+<li>The score bar.</li>
+<li>Team introductions, the key players card, the coin toss, penalty and replay challenge lower thirds, and the quarter-break cards.</li>
+<li>The transitions into and out of replays, including the bumper before a replay challenge.</li>
+<li>The wind graphic and the kick timing panel.</li>
+<li>The play-call screen and the colors of the other HUD pieces.</li>
+<li>The halftime and postgame shows, with the network&#x27;s own open and score card.</li>
+</ul>
+<h3>Turning pieces on and off</h3>
+<p>Each piece can be switched on or off by itself on the BROADCAST tab or in Video Settings: Broadcast Scorebug, Broadcast Cards, Broadcast Replay Transition, Broadcast Kick Graphics, Broadcast Play Call and Broadcast HUD Colors. Crowd Colors dresses the fans in the two teams&#x27; colors, and Helmet Logo Size scales every team&#x27;s helmet logo from 50% to 130%.</p>
+      <p>Each network also has its own replay challenge bumper and official review entrance, and the kick timing panel
+      shows the kick's power.</p>
       <figure class="shot"><img src="img/shots/broadcast.jpg" alt="A network package: score bar, team intro or replay wipe" loading="lazy"><figcaption>A network package: score bar, team intro or replay wipe</figcaption></figure>
     </div>
   </div>
 
-  <div class="feature" id="season">
-    <div><div class="label">Modes</div><h2>Season Mode</h2></div>
+  <div class="feature" id="shows">
+    <div><div class="label">Presentation</div><h2>Halftime and postgame shows</h2>
+      <p class="why">Each network's own show, from its animated open to the Player of the Game.</p></div>
     <div class="prose">
       <ul>
-        <li>Pick your team from all 32 and a schedule year from 2002 to 2020, with that season's real schedule.</li>
-        <li>The playoffs follow that year's format: 12 teams through 2019, 14 in 2020.</li>
-        <li>Standings for each division and conference, the full playoff tree, awards, stats and the injury report.</li>
-        <li>Coaching &gt; Gameplan sets your tendencies for the season; depth charts for all 32 teams.</li>
+        <li>The show opens with the network's animated open and the score.</li>
+        <li>Highlights play as video, as they did on the Xbox 360.</li>
+        <li>The team comparison, the stat leaders and a Player of the Game card are drawn in the network's style.</li>
+        <li>The broadcast music plays through halftime and the postgame show.</li>
       </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="stat-graphics">
+    <div><div class="label">Presentation</div><h2>Stat graphics</h2>
+      <p class="why">Lower thirds that tell the story of the game as it happens.</p></div>
+    <div class="prose">
+      <ul>
+        <li>Stat lower thirds in the network's style, with up to four stats.</li>
+        <li>A drive summary after every scoring drive, and the kicker's line after his made kicks.</li>
+        <li>A Blocking card with each team's pass and run block win rates, and Pressures Today for a pass rusher with
+        three or more pressures.</li>
+        <li>Targets for receivers without a touchdown, and a Head Coach lower third after timeouts.</li>
+        <li>The FOX ticker has its own play clock, which turns red under 10 seconds.</li>
+        <li>The pregame intro names each team's real 2004 stadium.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="crowd">
+    <div><div class="label">Presentation</div><h2>Crowd and stadium PA</h2>
+      <p class="why">A home crowd and a PA that react to what just happened.</p></div>
+    <div class="prose">
+      <ul>
+        <li>The crowd roars for big home plays and applauds short gains.</li>
+        <li>It goes quiet after a visitors' touchdown or breakaway, holds its roar through the extra point and gets
+        louder late in close games.</li>
+        <li>Broken tackles, turnovers and home pass breakups get an "ohhh", and a home win gets a sustained roar.</li>
+        <li>Domes sound enclosed, with a fuller, darker sound and reflections off the roof.</li>
+        <li>Audio Output plays the game's 5.1 mix through speakers or folds it for headphones.</li>
+        <li>The stadium PA plays your own songs after the home team's good moments, tagged by situation: Home First
+        Down, Defensive Third Down, Home Touchdown, Home Field Goal, Big Play, Home Gets the Ball and Long Break. See
+        <a href="#music">Custom Music</a>.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="eras">
+    <div><div class="label">Presentation</div><h2>Eras</h2></div>
+    <div class="prose">
+      <p>Era sets the season that the league, uniforms, stadium advertising and TV graphics are styled after. The Legacy Edition ships with 2004, the season of NFL 2K5. Other eras are open to modders.</p>
+      <p>Crowd Colors dresses the fans in the two teams' colors. Season Mode already plays any real NFL schedule from
+      2002 to 2020, with that year's playoff format.</p>
+      <figure class="shot"><img src="img/shots/era.jpg" alt="An era&#x27;s uniforms, field and stadium ads" loading="lazy"><figcaption>An era&#x27;s uniforms, field and stadium ads</figcaption></figure>
+    </div>
+  </div>
+
+  <!-- ============================== GAME MODES ============================== -->
+  <h2 class="feature-cat" id="game-modes">Game Modes</h2>
+
+  <div class="feature" id="game-modes-overview">
+    <div><div class="label">Game Modes</div><h2>At a glance</h2></div>
+    <div class="prose">
+      <ul>
+        <li>Coach Mode: full control, auto, or coach mode with auto snap and a pre-play lockout.</li>
+        <li>Season with NFL schedules from 2002 to 2020.</li>
+        <li>A revamped simulation engine for realistic stats.</li>
+        <li>Playoffs mode with different formats.</li>
+        <li>Enhanced Practice with different play types, playbook selection and venues.</li>
+        <li>Situation mode, which can turn the crowd off for a scrimmage feel.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="feature" id="modes">
+    <div><div class="label">Game Modes</div><h2>Situation, Playoffs and Coach Mode</h2></div>
+    <div class="prose">
+      <h3>Situation</h3>
+      <p>Main Menu &gt; Situation lets you set the quarter, the time remaining, the score, the team with the ball and the spot of the ball. Press Start and pick the two teams, and play begins at that exact moment with no pregame show or coin toss. Enable Crowd Off empties the stands. During a game started from Situation, Pause &gt; Situation lets you change the setup and restart.</p>
+      <h3>Playoffs</h3>
+      <p>Main Menu &gt; Playoffs goes straight to a playoff bracket:</p>
+<ul>
+<li>Bracket Type sets an 8, 12 or 14-team bracket.</li>
+<li>Your Team picks the team you control, or None to watch every game CPU against CPU.</li>
+<li>Any team can be placed in any seed.</li>
+</ul>
+<p>Press Start to open the first round. The bracket reseeds after each round, as it does in the NFL.</p>
+      <h3>Team Control and Coach Mode</h3>
+      <p>The original game had one Coach Mode switch for both sides of the ball. Each side now has its own setting, Team Control: Offense and Team Control: Defense:</p>
+<ul>
+<li>Full Control: you call the plays and play them.</li>
+<li>Coach Mode: you call the plays and make the adjustments, and the CPU plays them.</li>
+<li>Auto: the CPU calls and plays.</li>
+</ul>
+<p>When Coach Mode is on:</p>
+<ul>
+<li>Auto Snap (offense): when it is Off, you snap the ball with A. When it is On, the quarterback snaps the ball.</li>
+<li>Pre-Play Cutoff (Off, or 5 to 20 seconds): once the play clock falls below this time, audibles, hot routes and adjustments are locked. A still snaps the ball.</li>
+<li>Auto Timeouts: when it is On, the CPU can call your timeouts as well. When it is Off, only you can call them.</li>
+</ul>
+<p>Team Control works in Quick Game, Season and Situation, but not in Practice.</p>
+      <figure class="shot empty"><div class="shot-box"><span class="shot-tag">SCREENSHOT</span><span class="shot-what">Situation mode: setting the quarter, time, score and spot</span><code>img/shots/situation.jpg</code></div></figure>
+    </div>
+  </div>
+
+  <div class="feature" id="season">
+    <div><div class="label">Game Modes</div><h2>Season Mode</h2></div>
+    <div class="prose">
+      <h3>Starting a season</h3>
+<ol>
+<li>Go to Season &gt; New and pick your team from all 32.</li>
+<li>Pick a schedule year from 2002 to 2020. The season uses that year&#x27;s real NFL schedule.</li>
+</ol>
+<p>The playoffs follow that year&#x27;s format: 12 teams from 2002 through 2019, and 14 teams in 2020.</p>
+<h3>The divisions</h3>
+<p>The league uses the eight NFL divisions:</p>
+<ul>
+<li>AFC East: Bills, Dolphins, Patriots and Jets.</li>
+<li>AFC North: Ravens, Bengals, Browns and Steelers.</li>
+<li>AFC South: Texans, Colts, Jaguars and Titans.</li>
+<li>AFC West: Broncos, Chiefs, Raiders and Chargers.</li>
+<li>NFC East: Cowboys, Giants, Eagles and Redskins.</li>
+<li>NFC North: Bears, Lions, Packers and Vikings.</li>
+<li>NFC South: Falcons, Panthers, Saints and Buccaneers.</li>
+<li>NFC West: Cardinals, Rams, 49ers and Seahawks.</li>
+</ul>
+<h3>The Season menu</h3>
+<ul>
+<li>Standings shows all eight divisions, followed by the full AFC and NFC standings.</li>
+<li>Playoff Tree shows the full NFL playoff bracket.</li>
+<li>Awards, Stats and Injury Report track the season.</li>
+<li>Coaching &gt; Gameplan holds your team&#x27;s tendencies for this season. They start from the values under Rosters &gt; Coaching.</li>
+<li>Depth charts are available for all 32 teams.</li>
+</ul>
+<p>A season saves every team, every result and the schedule year.</p>
+      <p>Every simulated game is played out by the rebuilt <a href="#sim">simulation engine</a>.</p>
       <figure class="shot empty"><div class="shot-box"><span class="shot-tag">SCREENSHOT</span><span class="shot-what">Season Mode: standings and the playoff tree</span><code>img/shots/season-standings.jpg</code></div></figure>
     </div>
   </div>
 
   <div class="feature" id="sim">
-    <div><div class="label">Simulation</div><h2>Simulated games, rebuilt</h2>
-      <p class="why">Why: the original sim ignored each team's coaching tendencies, secretly helped trailing teams,
-      and its stats didn't look like the NFL.</p></div>
+    <div><div class="label">Game Modes</div><h2>Simulated Games</h2>
+      <p class="why">The original simulation ignored each team&#x27;s coaching tendencies, secretly helped teams that were behind, and produced statistics that did not look like the NFL.</p></div>
     <div class="prose">
-      <ul>
-        <li>Line play decides games: every snap starts with the line battle.</li>
-        <li>QBs are judged on reading coverage and composure; pass defense comes from the corners, safeties and rush.</li>
-        <li>Each team's Coaching sliders change how it plays.</li>
-        <li>Stats match the 2004 NFL: points, yards, sacks, interceptions, penalties and kicking.</li>
-        <li>Late games have a real clock: hurry-ups, clock-killing leaders, late field goals.</li>
-        <li>No hidden help for trailing teams.</li>
-      </ul>
+      <h3>How it works now</h3>
+<ul>
+<li>Line play decides games. Every snap starts with the offensive line against the defensive front: a strong pass rush brings sacks, scrambles and hurried throws, good protection gives clean pockets, a strong run-blocking line opens lanes, and a stout run defense stuffs runs.</li>
+<li>Quarterbacks are judged mostly on Pass Read Coverage and Composure. Pass Power matters mostly on deep throws, Composure matters most on third down, in the red zone and late in close games, and quarterbacks who read coverage well throw fewer interceptions.</li>
+<li>Pass defense comes from the cornerbacks, safeties and linebackers: their coverage, speed, coverage reading and ball skills. Run defense comes from the front seven&#x27;s run coverage, tackling and strength, and the defensive line&#x27;s size.</li>
+<li>Every row under Rosters &gt; Coaching changes how a team plays: Run vs Pass, Deep vs Short, Inside vs Outside, Man vs Zone, Blitz, fourth-down and two-point decisions, and Defensive Adjustment Frequency and IQ.</li>
+<li>Statistics match the 2004 NFL: points, yards per carry and per pass, completion, interception and sack rates, third-down conversions, penalties and kicking.</li>
+<li>Late in games the clock is real: teams run hurry-up offenses, leaders kill the clock, and teams kick late field goals.</li>
+<li>There is no hidden help for a team that is behind, so strong teams pull away from weak ones the way they do in real seasons.</li>
+</ul>
       <figure class="shot empty"><div class="shot-box"><span class="shot-tag">SCREENSHOT</span><span class="shot-what">A simulated game&#x27;s box score or season stats</span><code>img/shots/sim-stats.jpg</code></div></figure>
     </div>
   </div>
 
-  <div class="feature" id="gameplay">
-    <div><div class="label">On the field</div><h2>New gameplay</h2></div>
+  <div class="feature" id="practice">
+    <div><div class="label">Game Modes</div><h2>Practice</h2></div>
     <div class="prose">
-      <h3>Coverage shells</h3>
-      <p>On the defensive play call, LB cycles Base, Cover 1, Cover 2, Cover 3, Cover 0 and Cover 4. Only the
-      secondary's alignment changes, so you can show Cover 2 and play the call. Before the snap, LT or RT with the
-      right stick moves zones, man coverage and safeties deeper, shallower, wider or tighter. CPU defenses pick shells
-      by down, distance, score and clock.</p>
-      <h3>Hot routes, smart routes and double moves</h3>
-      <p>Push the right stick to pick a route, then press the receiver's button. Hold the button for a smart route that
-      breaks off the first-down marker; hold the stick for a double move (out-and-in, post-corner and more).</p>
-      <h3>Protecting the ball</h3>
-      <p>Hold LB + RB while carrying to cover the ball with both hands: fumbles are 75% less likely, at a little
-      speed and no special moves. CPU runners cover up in traffic and to protect a late lead.</p>
-      <h3>Stamina 2.0</h3>
-      <p>At launch, a sprint drained about 20 times a jog and a juke, spin or stiff arm over 40 times, so players ran
-      themselves out, and tired ball carriers lost far more than tired defenders. Now a sprint costs about 2.5 times
-      a jog, ratings drop fairly, the Stamina rating counts, linemen tire most, and Big Play Subs keep starters in
-      when it matters.</p>
-      <h3>And more</h3>
       <ul>
-        <li>Strafe on defense (hold LT), sideline and deep passes in the No Huddle list, mid-game depth charts.</li>
-        <li>Bigger defensive playbooks: more man and zone blitzes, QB spies that follow the QB.</li>
-        <li>Auto Kickoffs, Field Goals and Punts: the CPU aims, you start the kick.</li>
+        <li>Press Y after a play to run the same offensive and defensive plays again.</li>
+        <li>New play types: Rollout Pass, PA Rollout and Screen Pass on offense, and Cover 1, Cover 2, Cover 3 and
+        Cover 4 on defense.</li>
+        <li>Practice PA Music plays stadium songs while you practice.</li>
       </ul>
-      <figure class="shot empty"><div class="shot-box"><span class="shot-tag">SCREENSHOT</span><span class="shot-what">The defensive play call with a coverage shell picked</span><code>img/shots/coverage-shell.jpg</code></div></figure>
     </div>
   </div>
 
-  <div class="feature" id="modes">
-    <div><div class="label">Control</div><h2>Coach Mode and new modes</h2></div>
+  <div class="feature" id="options">
+    <div><div class="label">Game Modes</div><h2>Clock and game options</h2></div>
     <div class="prose">
       <ul>
-        <li>Team Control for offense and defense separately: Full Control, Coach Mode (you call, the CPU plays) or Auto.
-        Coach Mode adds Auto Snap, a pre-play cutoff and auto timeouts.</li>
-        <li>Situation: set the quarter, time, score, possession and spot, and play from that moment.</li>
-        <li>Playoffs: an 8, 12 or 14-team bracket with any team in any seed, reseeded as in the NFL.</li>
-        <li>A smarter Accelerated Clock, kneel-down runoff and a longer defensive play-call countdown.</li>
-        <li>Anyone but a kicker or punter can play out of position.</li>
-      </ul>
-      <figure class="shot empty"><div class="shot-box"><span class="shot-tag">SCREENSHOT</span><span class="shot-what">Situation mode: setting the quarter, time, score and spot</span><code>img/shots/situation.jpg</code></div></figure>
-    </div>
-  </div>
-
-  <div class="feature" id="music">
-    <div><div class="label">Sound</div><h2>Custom music</h2></div>
-    <div class="prose">
-      <p>Add your own MP3s in the Custom Music Editor and choose where each plays: the menus, the stadium PA (with
-      stadium echo, at the moment you pick, such as a big defensive play or a score), or each network's broadcast
-      music. Set where each PA clip starts and preview it before you play.</p>
-      <figure class="shot"><img src="img/shots/music-editor.jpg" alt="The Custom Music Editor" loading="lazy"><figcaption>The Custom Music Editor</figcaption></figure>
-    </div>
-  </div>
-
-  <div class="feature" id="textures">
-    <div><div class="label">Open platform</div><h2>Textures and assets</h2></div>
-    <div class="prose">
-      <ul>
-        <li>Texture packs: HD field grass, uniforms, logos, team banners, stadium ads, the ball and more. Each pack
-        switches on or off in the Launcher.</li>
-        <li>The Texture and Asset Editor: logos, uniforms, equipment, team colours and legend faces, with changes
-        shown in the running game within a second.</li>
-        <li>Packs are plain image folders: anyone can make one and share it.</li>
-      </ul>
-      <figure class="shot"><img src="img/shots/texture-editor.jpg" alt="The Texture and Asset Editor beside the running game" loading="lazy"><figcaption>The Texture and Asset Editor beside the running game</figcaption></figure>
+<li>Accelerated Clock Min Time (10 to 20 seconds): with Accelerated Clock turned on, the play clock drops to this time after each play, and a running game clock loses the same amount. The original game instead ran both clocks at triple speed, and only while more than 20 seconds were left.</li>
+<li>Kneel Clock Runoff (On): when the leading team kneels late in the game and the other team has no timeouts left, the clock runs out.</li>
+<li>Def Playcall Countdown (10 to 30 seconds; the original was 10): the time the defense has to choose a play after the offense has chosen its play.</li>
+</ul>
+      <p>Auto Kickoffs, Auto Field Goals and Auto Punts, a Home Field Advantage slider, the depth chart from the pause
+      menu in the middle of a game, and blocking win rates in Stat Central.</p>
     </div>
   </div>
 </div>

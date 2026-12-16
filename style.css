@@ -185,6 +185,24 @@ td:first-child { color: var(--gold); font-weight: 600; white-space: nowrap; }
 .toc a.on { color: var(--gold); border-left-color: var(--gold); }
 .topic { padding: 6px 0 30px; border-bottom: 1px solid var(--line); margin-bottom: 30px; scroll-margin-top: 80px; }
 .topic h2 { font-size: 26px; }
+.toc-cat {
+  font: 700 12.5px/1.2 var(--plate); letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold);
+  padding: 16px 12px 6px;
+}
+.toc-cat:first-child { padding-top: 0; }
+.guide-cat, .feature-cat {
+  font: 700 15px/1.2 var(--plate); letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold);
+  border-bottom: 2px solid var(--gold-dark); padding-bottom: 8px; margin: 10px 0 26px; scroll-margin-top: 80px;
+}
+
+/* Features page: the five categories, as on the feature graphics (tools/promo) */
+.cat-jump { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.cat-jump a {
+  font: 700 13px/1 var(--plate); letter-spacing: 0.1em; text-transform: uppercase; color: #bebec8;
+  padding: 10px 16px; border: 1px solid var(--line); background: var(--panel-2);
+}
+.cat-jump a:hover { color: var(--panel); background: var(--gold); border-color: var(--gold); text-decoration: none; }
+.feature-cat ~ .feature-cat { margin-top: 40px; }
 
 /* Footer */
 footer { border-top: 1px solid var(--line); padding: 30px 0 40px; color: var(--dim); font-size: 13px; text-align: center; }
