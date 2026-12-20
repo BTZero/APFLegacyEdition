@@ -217,3 +217,23 @@ footer p { max-width: 900px; margin: 6px auto; }
 .hero-shot { max-width: 960px; margin: 44px auto 0; }
 .feature .shot { margin-top: 16px; }
 .card .shot { margin: -6px 0 14px; }
+.shot a.zoom { display: block; cursor: zoom-in; }
+.shot a.zoom img { transition: border-color 0.15s, transform 0.15s; }
+.shot a.zoom:hover img { border-color: var(--gold-dark); transform: translateY(-2px); }
+
+/* Full-size screenshot over the page (LIGHTBOX_SCRIPT in build_site.py) */
+.lightbox {
+  position: fixed; inset: 0; z-index: 100; display: none; align-items: center; justify-content: center;
+  background: rgba(4, 4, 8, 0.92); cursor: zoom-out;
+}
+.lightbox.on { display: flex; }
+.lightbox img { max-width: 94vw; max-height: 90vh; border-radius: 6px; border: 1px solid var(--line);
+  box-shadow: 0 10px 60px rgba(0, 0, 0, 0.7); }
+.lightbox button {
+  position: absolute; background: rgba(20, 20, 28, 0.85); color: var(--text); border: 1px solid var(--line);
+  border-radius: 50%; width: 46px; height: 46px; font-size: 28px; line-height: 1; cursor: pointer;
+}
+.lightbox button:hover { color: var(--gold); border-color: var(--gold-dark); }
+.lb-close { top: 18px; right: 18px; }
+.lb-prev { left: 18px; top: 50%; transform: translateY(-50%); }
+.lb-next { right: 18px; top: 50%; transform: translateY(-50%); }

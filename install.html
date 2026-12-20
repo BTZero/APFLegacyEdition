@@ -133,7 +133,7 @@
 <li>The build stops with an error: read the message, which names the missing tool or file, and check build.log for the full output. Open a new terminal after installing build tools so that they are found.</li>
 <li>PLAY shows RUNNING: the game is already open. Close the game before you change texture packs.</li>
 <li>A menu is black: set GRAPHICS &gt; Render Path to Accurate.</li>
-<li>The game runs slowly: use the Performance preset, set Internal Resolution to 1x, or turn off the lighting effects.</li>
+<li>The game runs slowly: use the Performance preset, set Internal Resolution to 720p, or turn off the lighting effects.</li>
 <li>The game stutters the first time an effect appears: the game is building that effect&#x27;s shaders. The stutter stops once each shader has been built.</li>
 <li>AMD graphics cards are untested. If the game crashes or runs slowly on one, set GRAPHICS &gt; Render Path to Fast.</li>
 <li>On a laptop with two graphics chips, make sure the game uses the dedicated one in Windows Settings &gt; Display &gt; Graphics.</li>
@@ -160,5 +160,34 @@
     Concepts.</p>
   </div>
 </footer>
+<script>
+const zooms = [...document.querySelectorAll('a.zoom')];
+if (zooms.length) {
+  const box = document.createElement('div');
+  box.className = 'lightbox';
+  box.innerHTML = '<img alt=""><button class="lb-close" aria-label="Close">&times;</button>' +
+    '<button class="lb-prev" aria-label="Previous">&#8249;</button><button class="lb-next" aria-label="Next">&#8250;</button>';
+  document.body.appendChild(box);
+  const img = box.querySelector('img');
+  let at = 0;
+  const show = i => { at = (i + zooms.length) % zooms.length; img.src = zooms[at].href; };
+  const close = () => { box.classList.remove('on'); document.body.style.overflow = ''; };
+  zooms.forEach((a, i) => a.addEventListener('click', e => {
+    e.preventDefault(); show(i); box.classList.add('on'); document.body.style.overflow = 'hidden';
+  }));
+  box.addEventListener('click', e => {
+    if (e.target.closest('.lb-prev')) show(at - 1);
+    else if (e.target.closest('.lb-next')) show(at + 1);
+    else close();
+  });
+  document.addEventListener('keydown', e => {
+    if (!box.classList.contains('on')) return;
+    if (e.key === 'Escape') close();
+    else if (e.key === 'ArrowLeft') show(at - 1);
+    else if (e.key === 'ArrowRight') show(at + 1);
+  });
+  if (zooms.length < 2) box.querySelectorAll('.lb-prev, .lb-next').forEach(b => b.remove());
+}
+</script>
 </body>
 </html>
