@@ -39,19 +39,18 @@
 <h3>Step 1: Extract the package</h3>
 <p>Extract the whole zip to a folder that you can write to, for example C:\Games\APF 2K8 Legacy Edition. Do not use Program Files, because Windows blocks programs from writing there, and do not use a OneDrive-synced folder such as the Desktop or Documents, because OneDrive would try to upload the 6 GB replay drive. If you downloaded a separate texture pack, extract it into the same folder.</p>
 <h3>Step 2: Copy your game files</h3>
-<p>Copy your All-Pro Football 2K8 game files into the assets folder inside the Legacy Edition folder. You need default.xex and every folder that sits beside it on the disc, extracted from the disc itself, not a single .iso file. Leave the PNG files that are already in the assets folder where they are.</p>
+<p>Copy your All-Pro Football 2K8 game files into the assets folder inside the Legacy Edition folder. You need default.xex, 0A, 0B, 1A and 1B, extracted from the disc itself, not a single .iso file. Leave the PNG files that are already in the assets folder where they are.</p>
 <h3>Step 3: Install the build tools</h3>
-<p>These tools are free, but they are not included, because Microsoft does not allow the Windows SDK and its C++ libraries to be redistributed. You only install them once.</p>
+<p>These tools are free, but they are not included, because Microsoft does not allow the Windows SDK and its C++ libraries to be redistributed. You only install them once. Not sure what you already have? Run &quot;Build 2K8 Legacy Edition.bat&quot;: it lists everything that is missing, with a command to copy for each.</p>
 <ul>
 <li>Visual Studio 2022 or newer, or just the Visual Studio Build Tools, from visualstudio.microsoft.com/downloads. Select the &quot;Desktop development with C++&quot; workload, and make sure it includes the MSVC x64 build tools and a Windows 10 or Windows 11 SDK. This is about 5 to 7 GB.</li>
 <li>LLVM (Clang) 20 or newer. In a terminal, run: winget install LLVM.LLVM</li>
 <li>CMake 3.25 or newer. In a terminal, run: winget install Kitware.CMake</li>
 <li>Ninja. In a terminal, run: winget install Ninja-build.Ninja</li>
-<li>Python 3 from python.org. During setup, tick &quot;Add python.exe to PATH&quot;. The build uses Python to rebuild the equipment models from your game files.</li>
+<li>Python 3 from python.org. During setup, tick &quot;Add python.exe to PATH&quot;. Or, in a terminal, run: winget install Python.Python.3.13. The build uses Python to rebuild the equipment models and some textures from your game files. If its numpy and Pillow add-ons are missing, the build downloads them into its own folder.</li>
 </ul>
-<p>Open a new terminal after installing everything so that the tools are found.</p>
 <h3>Step 4: Build the game</h3>
-<p>Run &quot;Build 2K8 Legacy Edition.bat&quot; in the Legacy Edition folder. It recompiles your default.xex into C++ with the ReXGlue SDK, compiles it, and places &quot;2K8 Legacy Edition.exe&quot; in the bin folder. The first build takes about 2 minutes on a fast 24-thread processor and up to about 20 minutes on a 4-core processor. Everything the build does is written to build.log. If the build stops, its message names the tool or file that is missing, and build.log has the complete output.</p>
+<p>Run &quot;Build 2K8 Legacy Edition.bat&quot; in the Legacy Edition folder. It recompiles your default.xex into C++ with the ReXGlue SDK, compiles it, and places &quot;2K8 Legacy Edition.exe&quot; in the bin folder. The first build takes about 4 minutes on a fast 24-thread processor and perhaps 25 minutes on a 4-core processor. As its last step, the build uses your own game files to make the crowd&#x27;s jersey numbers, the bench players&#x27; uniforms, the coaches&#x27; 2004 clothing and the referees. Everything the build does is written to build.log. If the build stops, its message names the tool or file that is missing, and build.log has the complete output.</p>
 <h3>Step 5: Start the game</h3>
 <p>Run &quot;APF 2K8 LE - Launcher&quot;. The light at the bottom left of the Launcher turns green when it finds your game files. If it stays red, click BROWSE and select the folder that holds default.xex. Choose your settings and press PLAY. If Windows SmartScreen warns you about an unknown app, click More info and then Run anyway.</p>
 <h3>Step 6: Import from NFL 2K5 (optional)</h3>
@@ -64,13 +63,15 @@
     <ul>
       <li>Visual Studio or the Visual Studio Build Tools:
       <a href="https://visualstudio.microsoft.com/downloads/">visualstudio.microsoft.com/downloads</a>, listed as
-      "Build Tools for Visual Studio".</li>
+      "Build Tools for Visual Studio". Or, in a terminal, on one line:
+      <code>winget install Microsoft.VisualStudio.2022.BuildTools --override "--passive --wait --add Microsoft.VisualStudio.Workload.VCTools --includeRecommended"</code></li>
       <li>LLVM (Clang), tested with version 23.1.4:
       <a href="https://github.com/llvm/llvm-project/releases">github.com/llvm/llvm-project/releases</a>, or
       <code>winget install LLVM.LLVM</code> in a terminal.</li>
       <li>CMake: <code>winget install Kitware.CMake</code></li>
       <li>Ninja: <code>winget install Ninja-build.Ninja</code></li>
-      <li>Python 3: <a href="https://www.python.org/">python.org</a>. Tick "Add python.exe to PATH" during setup.</li>
+      <li>Python 3: <a href="https://www.python.org/">python.org</a>. Tick "Add python.exe to PATH" during setup. Or, in
+      a terminal: <code>winget install Python.Python.3.13</code></li>
     </ul>
     <p><strong>APF 2K8 LE - Quick Start</strong> starts the game immediately with the Launcher's current settings,
     without opening the Launcher.</p>
@@ -98,12 +99,12 @@
     <div class="prose">
       <p>Storage breaks down as about 0.4 GB for the Legacy Edition, 0.3 GB for the build, 3.7 GB for your game files,
       6 to 8 GB for the build tools, and 6 GB that the game sets aside for its replay drive the first time it starts, as
-      the Xbox 360 does. The recommended PC holds 60 frames per second at 2x internal resolution, with brief drops in
+      the Xbox 360 does. The recommended PC holds 60 frames per second at 1440p internal resolution, with brief drops in
       busy moments.</p>
       <h3>On a slower PC</h3>
       <ul>
         <li>The shipped settings are tuned for the recommended PC. The following setup was tested and runs steadily on
-        an RTX 2060 Super with a Ryzen 7 2700: Internal Resolution 2x, FXAA, Texture Memory Standard, Shader
+        an RTX 2060 Super with a Ryzen 7 2700: Internal Resolution 1440p, FXAA, Texture Memory Standard, Shader
         Compilation Async, Render Path Accurate (ROV), Sun Shadows on, and Ambient Occlusion, Bounce Light, Bloom, Sun
         Shafts, Sharpening and Filmic off.</li>
         <li>The slowdowns come more from the processor than from the graphics card, so turning effects off helps more
@@ -115,7 +116,7 @@
         Windows Settings &gt; Display &gt; Graphics.</li>
       </ul>
       <p>The Texture and Asset Editor needs Python 3 with numpy and Pillow. To install them, run
-      <code>python -m pip install numpy Pillow</code> in a terminal. The game itself does not need them.</p>
+      <code>python -m pip install numpy Pillow</code> in a terminal. The build uses them as well, and downloads its own copy if they are missing.</p>
     </div>
   </div>
 </section>
