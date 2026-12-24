@@ -21,8 +21,8 @@
 <div class="page-head"><div class="wrap">
   <div class="label">Getting started</div>
   <h1>Install</h1>
-  <p class="sub">Extract the package, add your game files, install the build tools, build the game once, and press
-  PLAY. Each step is explained below.</p>
+  <p class="sub">Extract the package, add your game files, run the build once, and press PLAY. The build installs the
+  tools it needs if you let it. Each step is explained below.</p>
 </div></div>
 
 <section>
@@ -41,7 +41,7 @@
 <h3>Step 2: Copy your game files</h3>
 <p>Copy your All-Pro Football 2K8 game files into the assets folder inside the Legacy Edition folder. You need default.xex, 0A, 0B, 1A and 1B, extracted from the disc itself, not a single .iso file. Leave the PNG files that are already in the assets folder where they are.</p>
 <h3>Step 3: Install the build tools</h3>
-<p>These tools are free, but they are not included, because Microsoft does not allow the Windows SDK and its C++ libraries to be redistributed. You only install them once. Not sure what you already have? Run &quot;Build 2K8 Legacy Edition.bat&quot;: it lists everything that is missing, with a command to copy for each.</p>
+<p>These tools are free, but they are not included, because Microsoft does not allow the Windows SDK and its C++ libraries to be redistributed. You only install them once. The easy way is to go on to Step 4: &quot;Build 2K8 Legacy Edition.bat&quot; lists what is missing and, if you answer Y, installs all of it with Windows&#x27; package manager (winget). To install them yourself instead:</p>
 <ul>
 <li>Visual Studio 2022 or newer, or just the Visual Studio Build Tools, from visualstudio.microsoft.com/downloads. Select the &quot;Desktop development with C++&quot; workload, and make sure it includes the MSVC x64 build tools and a Windows 10 or Windows 11 SDK. This is about 5 to 7 GB.</li>
 <li>LLVM (Clang) 20 or newer. In a terminal, run: winget install LLVM.LLVM</li>
@@ -50,15 +50,22 @@
 <li>Python 3 from python.org. During setup, tick &quot;Add python.exe to PATH&quot;. Or, in a terminal, run: winget install Python.Python.3.13. The build uses Python to rebuild the equipment models and some textures from your game files. If its numpy and Pillow add-ons are missing, the build downloads them into its own folder.</li>
 </ul>
 <h3>Step 4: Build the game</h3>
-<p>Run &quot;Build 2K8 Legacy Edition.bat&quot; in the Legacy Edition folder. It recompiles your default.xex into C++ with the ReXGlue SDK, compiles it, and places &quot;2K8 Legacy Edition.exe&quot; in the bin folder. The first build takes about 4 minutes on a fast 24-thread processor and perhaps 25 minutes on a 4-core processor. As its last step, the build uses your own game files to make the crowd&#x27;s jersey numbers, the bench players&#x27; uniforms, the coaches&#x27; 2004 clothing and the referees. Everything the build does is written to build.log. If the build stops, its message names the tool or file that is missing, and build.log has the complete output.</p>
+<p>Run &quot;Build 2K8 Legacy Edition.bat&quot; in the Legacy Edition folder. It first asks whether you have an older version to bring over; press Enter if this is your first install. Then it recompiles your default.xex into C++ with the ReXGlue SDK, compiles it, and places &quot;2K8 Legacy Edition.exe&quot; in the bin folder. The first build takes about 4 minutes on a fast 24-thread processor and perhaps 25 minutes on a 4-core processor. As its last step, the build uses your own game files to make the crowd&#x27;s jersey numbers, the bench players&#x27; uniforms, the coaches&#x27; 2004 clothing and the referees. It also picks graphics settings that fit your graphics card and processor. Everything the build does is written to build.log. If the build stops, its message names the tool or file that is missing, and build.log has the complete output.</p>
 <h3>Step 5: Start the game</h3>
-<p>Run &quot;APF 2K8 LE - Launcher&quot;. The light at the bottom left of the Launcher turns green when it finds your game files. If it stays red, click BROWSE and select the folder that holds default.xex. Choose your settings and press PLAY. If Windows SmartScreen warns you about an unknown app, click More info and then Run anyway.</p>
+<p>Run &quot;APF 2K8 LE - Launcher&quot;. The light at the bottom left of the Launcher turns green when it finds your game files. If it stays red, click BROWSE and select the folder that holds default.xex. The game starts in full screen; change that or anything else on the settings tabs, and press PLAY. If Windows SmartScreen warns you about an unknown app, click More info and then Run anyway.</p>
 <h3>Step 6: Import from NFL 2K5 (optional)</h3>
 <p>If you own ESPN NFL 2K5 for the original Xbox, the Texture and Asset Editor can add its Revolution helmet, the NFL names in the commentary and NFL 2K5&#x27;s team stadiums. Open the NFL 2K5 Importer tab and click Import from my NFL 2K5 disc. See the NFL 2K5 Helmet, Commentary and Stadiums page.</p>
 <h3>The first start without a saved roster</h3>
 <p>If the package came without a saved roster, the game starts fresh and takes you through re-drafting the teams with the legends. The texture packs dress each team for a specific roster, including names, logos and uniforms, so a fresh draft will not match them. In that case, turn the team texture packs off on the Launcher&#x27;s TEXTURES tab, or edit them in the Texture and Asset Editor.</p>
 <h3>Updating to a new version</h3>
-<p>Back up the bin\saves folder first. Then extract the new version over your existing Legacy Edition folder and run &quot;Build 2K8 Legacy Edition.bat&quot; again. The build only recompiles what changed, so it is much faster the second time. The source\out folder holds about 250 MB of build files; you can delete it after a build if you need the space.</p>
+<ol>
+<li>Extract the new version to a new folder beside the old one. Do not extract it over the old one: that would replace your roster and settings with the new version&#x27;s.</li>
+<li>Copy or move your game files into the new assets folder, and run &quot;Build 2K8 Legacy Edition.bat&quot; there.</li>
+<li>The build finds the older folder and asks whether to bring over its seasons, settings, sliders and music, and then whether to keep your old roster or take the new one. The old folder is not changed, and what your files replace is kept in bin\saves\_from_this_version.</li>
+<li>Your own texture packs, and anything you imported from NFL 2K5, are not copied. Import those again in the Texture and Asset Editor.</li>
+<li>Delete the old folder once you are happy with the new one.</li>
+</ol>
+<p>The source\out folder holds about 250 MB of build files; you can delete it after a build if you need the space.</p>
     <h3 id="build-tools">Download links for the build tools</h3>
     <ul>
       <li>Visual Studio or the Visual Studio Build Tools:
@@ -131,7 +138,7 @@
     </ul>
     <ul>
 <li>The light at the bottom left of the Launcher is red: click BROWSE and select the folder that holds default.xex.</li>
-<li>The build stops with an error: read the message, which names the missing tool or file, and check build.log for the full output. Open a new terminal after installing build tools so that they are found.</li>
+<li>The build stops with an error: read the message, which names the missing tool or file, and check build.log for the full output. If a tool you have just installed is not found, run the build again.</li>
 <li>PLAY shows RUNNING: the game is already open. Close the game before you change texture packs.</li>
 <li>A menu is black: set GRAPHICS &gt; Render Path to Accurate.</li>
 <li>The game runs slowly: use the Performance preset, set Internal Resolution to 720p, or turn off the lighting effects.</li>
@@ -146,7 +153,7 @@
 <li>Player photos are wrong after a roster import: turn on Disable Player Portraits on the TEXTURES tab.</li>
 <li>A PS2 save will not import: set the location of mymc.exe on the import tab.</li>
 <li>The game freezes: press F12, which writes hang_report.txt, and then close the game.</li>
-<li>Reporting a problem: include the newest file from the logs folder in your report.</li>
+<li>Reporting a problem: include crash_report.txt or hang_report.txt from the bin folder, if there is one.</li>
 </ul>
   </div>
 </section>
