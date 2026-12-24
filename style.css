@@ -130,6 +130,7 @@ h3 { font-size: 19px; color: var(--text); margin: 0 0 8px; }
 .card p { margin: 0 0 10px; color: #cfcfd6; }
 .card .more { font: 700 13px/1 var(--plate); letter-spacing: 0.08em; }
 .card.maroon { border-top-color: #b8304a; }
+.card.wide { grid-column: 1 / -1; }
 
 /* Feature rows */
 .feature { display: grid; grid-template-columns: 260px 1fr; gap: 32px; padding: 34px 0; border-top: 1px solid var(--line); }
