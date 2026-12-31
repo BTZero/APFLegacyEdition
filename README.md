@@ -4,7 +4,7 @@
 
 **A free, fan-made PC recompilation of the Xbox 360 football classic, rebuilt for simulation football fans.**
 
-Early Access v0.8 · Windows 10 and 11 (64-bit) · Created by BT Zero
+Early Access v0.9 · Windows 10 and 11 (64-bit) · Created by BT Zero
 
 **[Website](https://btzero.github.io/APFLegacyEdition/)** · **[Install guide](https://btzero.github.io/APFLegacyEdition/install.html)** · **[Downloads](https://github.com/BTZero/APFLegacyEdition/releases)** · **[About](https://btzero.github.io/APFLegacyEdition/about.html)**
 
